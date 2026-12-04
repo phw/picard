@@ -105,7 +105,7 @@ jobs:
         signing-account-name: ${{ secrets.AZURE_CODE_SIGNING_NAME }}
         certificate-profile-name: ${{ secrets.AZURE_CERT_PROFILE_NAME }}
         files-folder: dist\picard
-        files-folder-filter: exe
+        files-folder-filter: exe,dll
         files-folder-recurse: true
         timestamp-rfc3161: http://timestamp.acs.microsoft.com
         timestamp-digest: SHA256
